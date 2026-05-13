@@ -1,0 +1,51 @@
+milk_tea:
+  name: "Classic Milk Tea"
+  steps:
+    - action: move_to_dispenser
+      dispenser: 0
+      duration: 2.0
+    - action: dispense
+      dispenser: 0
+      press_count: 2
+    - action: move_to_dispenser
+      dispenser: 2
+      duration: 2.0
+    - action: dispense
+      dispenser: 2
+      press_count: 1
+    - action: stir
+      n_circles: 3
+    - action: move_to_home
+      duration: 1.5
+
+espresso:
+  name: "Espresso Shot"
+  steps:
+    - action: move_to_dispenser
+      dispenser: 1
+      duration: 2.0
+    - action: dispense
+      dispenser: 1
+      press_count: 1
+    - action: move_to_home
+      duration: 1.5
+
+latte:
+  name: "Cafe Latte"
+  steps:
+    - action: move_to_dispenser
+      dispenser: 1
+      duration: 2.0
+    - action: dispense
+      dispenser: 1
+      press_count: 1
+    - action: move_to_dispenser
+      dispenser: 2
+      duration: 2.0
+    - action: dispense
+      dispenser: 2
+      press_count: 2
+    - action: stir
+      n_circles: 2
+    - action: move_to_home
+      duration: 1.5

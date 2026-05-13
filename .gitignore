@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+outputs/
+*.log
+assets/urdf/*.urdf
+data/
+*.pt
+*.onnx
+depth_raw.npy
+build_log.txt

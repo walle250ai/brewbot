@@ -1,0 +1,13 @@
+pybullet==3.2.6
+ikpy==3.3.1
+numpy==1.26.4
+opencv-python==4.9.0.80
+fastapi==0.110.3
+uvicorn[standard]==0.29.0
+streamlit==1.33.0
+pyyaml==6.0.1
+pydantic==2.6.4
+pydantic-settings==2.2.1
+structlog==24.1.0
+prometheus-client==0.20.0
+requests==2.31.0

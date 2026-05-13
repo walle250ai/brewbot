@@ -1,0 +1,26 @@
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    environment:
+      - SIM_GUI=false
+      - SIM_TIMESTEP=0.002
+    volumes:
+      - ./outputs:/app/outputs
+      - ./configs:/app/configs
+      - ./assets:/app/assets
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    environment:
+      - API_URL=http://api:8000
